@@ -1,0 +1,105 @@
+/* 🌙 Tema Gelap Elegan */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* 🧊 Kotak Utama */
+.converter-container {
+  background: rgba(20, 20, 20, 0.7);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  text-align: center;
+  width: 350px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  transition: transform 0.3s;
+}
+
+.converter-container:hover {
+  transform: translateY(-4px);
+}
+
+h1 {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0,255,255,0.6);
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 0.95em;
+  margin-bottom: 25px;
+}
+
+/* Input dan Select */
+.input-section, .output-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  background: rgba(255,255,255,0.2);
+  box-shadow: 0 0 10px rgba(0,255,255,0.4);
+}
+
+/* Tombol Konversi */
+button {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,255,255,0.5);
+}
+
+/* ✨ Hasil Konversi */
+.hasil {
+  margin-top: 25px;
+  font-size: 1.2em;
+  color: #00ffcc;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease-in-out;
+}
+
+.hasil.show {
+  opacity: 1;
+  transform: translateY(0);
+  text-shadow: 0 0 10px rgba(0,255,200,0.6), 0 0 20px rgba(0,255,255,0.3);
+}
+
+/* Tombol reset */
+.reset {
+  margin-top: 15px;
+  background: linear-gradient(135deg, #ff5f6d, #ffc371);
+  color: white;
+  box-shadow: 0 0 15px rgba(255, 100, 80, 0.4);
+}
